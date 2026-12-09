@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.0.0-rc.8](https://github.com/qvest-digital/dmf-mf-mxl-anctestwriter/compare/v1.0.0-rc.7...v1.0.0-rc.8) (2026-12-09)
+
+
+### Bug Fixes
+
+* **image:** run on go-mxl 1.1.0-rc.20 ([#19](https://github.com/qvest-digital/dmf-mf-mxl-anctestwriter/issues/19)) ([43da1bc](https://github.com/qvest-digital/dmf-mf-mxl-anctestwriter/commit/43da1bca979321b32a6e3e43bbb740082fd5abb3))
+
+
+### Continuous Integration
+
+* release with the DMF Access app token ([#17](https://github.com/qvest-digital/dmf-mf-mxl-anctestwriter/issues/17)) ([50494ab](https://github.com/qvest-digital/dmf-mf-mxl-anctestwriter/commit/50494abd6fea28297712684300df3af6173e6ba1))
+
+
+### Miscellaneous
+
+* license the repository under Apache 2.0 ([#16](https://github.com/qvest-digital/dmf-mf-mxl-anctestwriter/issues/16)) ([f3eada8](https://github.com/qvest-digital/dmf-mf-mxl-anctestwriter/commit/f3eada8bcf672491d5f79f3dbfb52d9a33921691))
+
 ## [1.0.0-rc.7](https://github.com/qvest-digital/dmf-mf-mxl-anctestwriter/compare/v1.0.0-rc.6...v1.0.0-rc.7) (2026-11-17)
 
 
